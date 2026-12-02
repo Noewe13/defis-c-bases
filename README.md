@@ -17,3 +17,4 @@ gcc -std=c11 -Wall -Wextra defiXX.c -o defiXX
 | defi04.c | Appréciation d'une note | if / else if / else |
 | defi05.c | Compter les éléments d'un tableau | sizeof |
 | defi06.c | Dessiner un triangle | boucles imbriquées |
+| defi10.c | fizzbuzz de 1 a 20
